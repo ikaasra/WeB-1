@@ -2,12 +2,9 @@
 @import url(./Fonts.css);
 
 main {
-  max-width: 1500px;
+  max-width: 1400px;
   margin: 10px auto;
-<<<<<<< HEAD
-=======
   transform: translateY(180px);
->>>>>>> 0cc3622 (Part2)
 }
 
 /*----------------------------Backup-button----------------------------*/
@@ -46,12 +43,6 @@ div.backup:hover {
   transform: scale(1.2);
   box-shadow: 0 0 8px purple;
 }
-<<<<<<< HEAD
-/*----------------------------Header----------------------------*/
-
-header {
-  width: 100%;
-=======
 
 /*----------------------------ScrollBar----------------------------*/
 div.scrollbar {
@@ -94,20 +85,16 @@ header {
   right: 90px;
   z-index: 200;
   width: 90%;
->>>>>>> 0cc3622 (Part2)
   /* background-color: bisque; */
   margin: 0 auto;
   display: flex;
   flex-flow: column;
-<<<<<<< HEAD
-=======
   background: rgba(255, 255, 255, 0.01);
   border-radius: 16px;
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   padding: 0 50px 20px 50px;
->>>>>>> 0cc3622 (Part2)
 }
 
 header > div {
@@ -132,14 +119,11 @@ header > div > .search {
   display: flex;
   align-items: center;
   justify-content: center;
-<<<<<<< HEAD
-=======
   border-radius: 15px;
   transition-duration: 0.1s;
 }
 header > div > .search:hover {
   box-shadow: 0 0 10px rgba(128, 128, 128, 0.5);
->>>>>>> 0cc3622 (Part2)
 }
 
 header > div > .search > input {
@@ -176,11 +160,7 @@ header > div > .contact {
   /* background-color: orange; */
   width: 14%;
   display: flex;
-<<<<<<< HEAD
-  gap: 10px;
-=======
   gap: 15px;
->>>>>>> 0cc3622 (Part2)
   align-items: center;
   justify-content: center;
 }
@@ -198,27 +178,21 @@ header > div > .contact > a:first-child {
   color: white;
   font-size: medium;
   text-decoration-line: none;
-<<<<<<< HEAD
-=======
   transition-duration: 0.3s;
 }
 header > div > .contact > a:first-child:hover {
   transform: scale(1.2);
   box-shadow: 0 0 15px #108101a4;
->>>>>>> 0cc3622 (Part2)
 }
 
 header > div > .contact > a {
   font-size: x-large;
   color: black;
-<<<<<<< HEAD
-=======
   transition-duration: 0.3s;
 }
 
 header > div > .contact > a:hover {
   transform: scale(1.2);
->>>>>>> 0cc3622 (Part2)
 }
 
 /*----------------------------List----------------------------*/
@@ -239,14 +213,11 @@ header > nav > ul > li {
   list-style: none;
   text-decoration: none;
   font-size: 13px;
-<<<<<<< HEAD
-=======
   transition-duration: 0.4s;
 }
 
 header > nav > ul > li:hover {
   transform: scale(1.2);
->>>>>>> 0cc3622 (Part2)
 }
 
 header > nav > ul > li > a {
@@ -262,16 +233,12 @@ header > nav > ul > li:nth-child(2) {
   border-left: 3px 3px black;
 }
 
-<<<<<<< HEAD
-/*----------------------------Swiper1----------------------------*/
-=======
 /*----------------------------AutoPlay----------------------------*/
->>>>>>> 0cc3622 (Part2)
 
 .swiper {
   width: 98%;
   height: 100%;
-  margin-top: 30px;
+  margin: 20px auto;
   border-radius: 15px;
 }
 
@@ -296,14 +263,6 @@ header > nav > ul > li:nth-child(2) {
 /*-----------------------------Section1-------------------------------*/
 
 section.se1 {
-<<<<<<< HEAD
-  background-color: orangered;
-  width: 98%;
-  margin: auto;
-  border-radius: 15px;
-  display: flex;
-  flex-flow: column;
-=======
   /* background-color: brown; */
   background:
     linear-gradient(
@@ -314,33 +273,22 @@ section.se1 {
     ),
     linear-gradient(to right, #59007c 0%, #080808 100%);
   width: 98%;
-  margin: auto;
+  margin: 20px auto;
   border-radius: 15px;
   /* display: flex;
   flex-flow: column; */
->>>>>>> 0cc3622 (Part2)
-  margin-block: 20px;
 }
 
 section.se1 > div:first-child {
   width: 100%;
-<<<<<<< HEAD
-  height: 100px;
-  background-color: skyblue;
-=======
   /* background-color: skyblue; */
->>>>>>> 0cc3622 (Part2)
   display: flex;
   justify-content: space-between;
   padding-inline: 25px;
 }
 
 section.se1 > div > .logo {
-<<<<<<< HEAD
-  background-color: orange;
-=======
   /* background-color: orange; */
->>>>>>> 0cc3622 (Part2)
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -357,11 +305,7 @@ section.se1 > div > .logo > h1 {
 }
 
 section.se1 > div > .timer {
-<<<<<<< HEAD
-  background-color: orange;
-=======
   /* background-color: orange; */
->>>>>>> 0cc3622 (Part2)
   width: 500px;
   height: 100px;
   display: flex;
@@ -371,7 +315,7 @@ section.se1 > div > .timer {
 }
 
 section.se1 > div > .timer > .more {
-  background-color: green;
+  /* background-color: green; */
   width: 35%;
   height: 50%;
   text-align: center;
@@ -380,7 +324,7 @@ section.se1 > div > .timer > .more {
 }
 
 section.se1 > div > .timer > .more > a {
-  background-color: aquamarine;
+  /* background-color: aquamarine; */
   width: 100%;
   height: 100%;
   display: inline-block;
@@ -391,7 +335,11 @@ section.se1 > div > .timer > .more > a {
 }
 
 section.se1 > div > .timer > .time {
-  background-color: green;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(11.9px);
+  -webkit-backdrop-filter: blur(11.9px);
   width: 65%;
   height: 45%;
   border-radius: 10px;
@@ -401,12 +349,9 @@ section.se1 > div > .timer > .time {
 
 .mySwiper2 {
   width: 96%;
-<<<<<<< HEAD
-=======
   padding-bottom: 20px;
   transform: translateY(-30px);
   cursor: grab;
->>>>>>> 0cc3622 (Part2)
 }
 
 .mySwiper2 .swiper-slide {
@@ -426,13 +371,6 @@ section.se1 > div > .timer > .time {
   object-fit: cover;
 }
 
-<<<<<<< HEAD
-/*-----------------------------Swiper3-------------------------------*/
-
-.mySwiper3 {
-  width: 100%;
-  padding-right: 190px;
-=======
 /*-----------------------------Section2-------------------------------*/
 
 section.se2 {
@@ -479,7 +417,7 @@ section.se3 {
     ),
     linear-gradient(to right, #108101 0%, #080808 100%);
   width: 98%;
-  margin: auto;
+  margin: 20px auto;
   border-radius: 15px;
   /* display: flex;
   flex-flow: column; */
@@ -522,7 +460,7 @@ section.se3 > div > .timer {
 }
 
 section.se3 > div > .timer > .more {
-  background-color: green;
+  /* background-color: green; */
   width: 35%;
   height: 50%;
   text-align: center;
@@ -531,7 +469,7 @@ section.se3 > div > .timer > .more {
 }
 
 section.se3 > div > .timer > .more > a {
-  background-color: aquamarine;
+  /* background-color: aquamarine; */
   width: 100%;
   height: 100%;
   display: inline-block;
@@ -542,7 +480,11 @@ section.se3 > div > .timer > .more > a {
 }
 
 section.se3 > div > .timer > .time {
-  background-color: blueviolet;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(11.9px);
+  -webkit-backdrop-filter: blur(11.9px);
   width: 65%;
   height: 45%;
   border-radius: 10px;
@@ -554,7 +496,6 @@ section.se3 > div > .timer > .time {
   width: 96%;
   transform: translateY(-30px);
   cursor: grab;
->>>>>>> 0cc3622 (Part2)
 }
 
 .mySwiper3 .swiper-slide {
@@ -564,11 +505,6 @@ section.se3 > div > .timer > .time {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 260px;
-<<<<<<< HEAD
-  margin-block: 20px;
-=======
->>>>>>> 0cc3622 (Part2)
 }
 
 .mySwiper3 .swiper-slide img {
@@ -577,15 +513,73 @@ section.se3 > div > .timer > .time {
   height: 100%;
   object-fit: cover;
 }
-<<<<<<< HEAD
-=======
+
+div.mySwiper3 > div.swiper-wrapper > div.swiper-slide {
+  position: relative;
+}
+
+div.mySwiper3 > div.swiper-wrapper > div.swiper-slide > div:first-child {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 50px;
+  height: 30px;
+  background: #d10000;
+  background: linear-gradient(
+    162deg,
+    rgba(209, 0, 0, 1) 0%,
+    rgba(219, 124, 0, 1) 63%
+  );
+  border-radius: 40px;
+}
+div.mySwiper3 > div.swiper-wrapper > div.swiper-slide > div:first-child > a {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 40px;
+  text-align: center;
+  text-decoration-line: none;
+  color: white;
+  font-weight: 100;
+  line-height: 35px;
+}
+
+div.mySwiper3 > div.swiper-wrapper > div.swiper-slide > div:nth-child(2) {
+  position: absolute;
+  bottom: 10px;
+  left: 28px;
+  width: 80%;
+  height: 40px;
+  background: #d10000;
+  background: linear-gradient(
+    162deg,
+    rgba(209, 0, 0, 1) 0%,
+    rgba(219, 124, 0, 1) 63%
+  );
+  border-radius: 10px;
+}
+
+div.mySwiper3 > div.swiper-wrapper > div.swiper-slide > div:nth-child(2) > a {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration-line: none;
+  color: white;
+  font-weight: 600;
+  line-height: 44px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
 
 /*-----------------------------Section4-------------------------------*/
 
 section.se4 {
   /* background-color: cadetblue; */
   width: 98%;
-  margin: 15px auto;
+  margin: 50px auto;
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -623,4 +617,350 @@ section.se4 > div > a > span {
 section.se4 > div > a:hover > span {
   text-shadow: 0 0 15px black;
 }
->>>>>>> 0cc3622 (Part2)
+
+/*-----------------------------Section5-------------------------------*/
+
+section.se5 {
+  width: 98%;
+  margin: 50px auto;
+  height: 600px;
+  /* background-color: green; */
+  display: flex;
+  justify-content: space-between;
+}
+
+section.se5 > div:first-child {
+  width: 47%;
+  height: 100%;
+  /* background-color: blue; */
+  display: flex;
+  gap: 20px;
+  flex-flow: column;
+  justify-content: space-between;
+}
+
+section.se5 > div:first-child > div.title {
+  width: 100%;
+  height: 70px;
+  /* background-color: orange; */
+  display: flex;
+  justify-content: space-between;
+}
+
+section.se5 > div:first-child > div.title > div.logo {
+  /* background-color: #00a645; */
+  width: 300px;
+  height: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+section.se5 > div:first-child > div.title > div.logo > img {
+  width: 40px;
+  height: 40px;
+}
+
+section.se5 > div:first-child > div.title > div.logo > h2 {
+  transition-duration: 0.2s;
+}
+
+section.se5 > div:first-child > div.title > div.logo > h2:hover {
+  color: #00a645;
+}
+
+section.se5 > div:first-child > div.title > div:last-child {
+  /* background-color: #00a645; */
+  width: 300px;
+  height: 100%;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+
+section.se5 > div:first-child > div.title > div:last-child > a {
+  text-decoration-line: none;
+  color: #159c03;
+  font-size: 20px;
+}
+
+section.se5 > div:first-child > div.content {
+  width: 100%;
+  height: 530px;
+  /* background-color: orange; */
+  display: flex;
+  justify-content: space-between;
+}
+
+section.se5 > div:first-child > div.content > div.vid > a {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 15px;
+}
+section.se5 > div:first-child > div.content > div.vid > a > video {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+}
+
+section.se5 > div:first-child > div.content > div.img {
+  width: 48%;
+  height: 100%;
+  /* background: red; */
+  display: flex;
+  flex-flow: row wrap;
+  gap: 19px;
+  justify-content: center;
+}
+
+section.se5 > div:first-child > div.content > div.img > * {
+  width: 46.9%;
+  height: 25%;
+  background-color: gray;
+  border-radius: 15px;
+}
+
+section.se5 > div:first-child > div.content > div.img > div > a {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+section.se5 > div:first-child > div.content > div.img > div > a > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(128, 128, 128, 0.267);
+  /* border-style: solid;
+  border-color: rgba(214, 214, 214, 0.664);
+  border-width: 1px; */
+  transition-duration: 0.2s;
+}
+
+section.se5 > div:first-child > div.content > div.img > div > a > img:hover {
+  box-shadow: 0 0 15px rgba(128, 128, 128, 0.747);
+  transform: scale(1.1);
+}
+
+/*------------------------------------*/
+
+section.se5 > div:last-child {
+  width: 47%;
+  height: 100%;
+  /* background-color: blue; */
+  display: flex;
+  flex-flow: column;
+  gap: 20px;
+}
+
+section.se5 > div:last-child > div.title {
+  width: 100%;
+  height: 70px;
+  /* background-color: orange; */
+  display: flex;
+  justify-content: space-between;
+}
+
+section.se5 > div:last-child > div.title > div.logo {
+  /* background-color: #00a645 */
+  width: 300px;
+  height: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+section.se5 > div:last-child > div.title > div.logo > img {
+  width: 40px;
+  height: 40px;
+}
+
+section.se5 > div:last-child > div.title > div.logo > h2 {
+  transition-duration: 0.2s;
+}
+
+section.se5 > div:last-child > div.title > div.logo > h2:hover {
+  color: #00a645;
+}
+
+section.se5 > div:last-child > div.title > div:last-child {
+  /* background-color: #00a645; */
+  width: 300px;
+  height: 100%;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+
+section.se5 > div:last-child > div.title > div:last-child > a {
+  text-decoration-line: none;
+  color: #159c03;
+  font-size: 20px;
+}
+
+section.se5 > div:last-child > div.content {
+  width: 100%;
+  height: 530px;
+  /* background-color: orange; */
+  display: flex;
+  justify-content: space-between;
+}
+
+section.se5 > div:last-child > div.content > div.vid > a {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 15px;
+}
+section.se5 > div:last-child > div.content > div.vid > a > video {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+}
+
+section.se5 > div:last-child > div.content > div.img {
+  width: 48%;
+  height: 100%;
+  /* background: red; */
+  display: flex;
+  flex-flow: row wrap;
+  gap: 19px;
+  justify-content: center;
+}
+
+section.se5 > div:last-child > div.content > div.img > * {
+  width: 46.9%;
+  height: 25%;
+  background-color: gray;
+  border-radius: 15px;
+}
+
+section.se5 > div:last-child > div.content > div.img > div > a {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+section.se5 > div:last-child > div.content > div.img > div > a > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(128, 128, 128, 0.267);
+  /* border-style: solid;
+  border-color: rgba(214, 214, 214, 0.664);
+  border-width: 1px; */
+  transition-duration: 0.2s;
+}
+
+section.se5 > div:last-child > div.content > div.img > div > a > img:hover {
+  box-shadow: 0 0 15px rgba(128, 128, 128, 0.747);
+  transform: scale(1.1);
+}
+
+/*-----------------------------Section6-------------------------------*/
+
+section.se6 {
+  width: 98%;
+  margin: auto;
+  margin-top: 50px;
+  /* background-color: burlywood; */
+  display: flex;
+  flex-flow: row wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+section.se6 > div.title {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  /* background-color: skyblue; */
+}
+
+section.se6 > div.title > div.logo {
+  width: 40%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* background-color: bisque; */
+}
+section.se6 > div.title > div.logo > img {
+  width: 40px;
+  height: 40px;
+}
+
+section.se6 > div.title > div.logo > h2 {
+  transition-duration: 0.2s;
+}
+
+section.se6 > div.title > div.logo > h2:hover {
+  color: #159c03;
+}
+
+section.se6 > div.title > div:last-child {
+  /* background-color: bisque; */
+  display: flex;
+  align-items: center;
+
+  justify-content: left;
+}
+
+/* section.se6 > div.title > div:last-child:hover > a{
+ transform: rotate(360deg);
+} */
+
+section.se6 > div.title > div:last-child > a {
+  font-size: 20px;
+  text-decoration-line: none;
+  color: #159c03;
+  transition-duration: 0.2s;
+}
+
+section.se6 > div.content {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+section.se6 > div.content > * {
+  width: 32.7%;
+  /* background-color: gray; */
+  border-radius: 15px;
+}
+
+section.se6 > div.content > div > a {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 50px;
+}
+
+section.se6 > div.content > div > a > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  transition-duration: 0.2s;
+}
+
+section.se6 > div.content > div > a > img:hover {
+  box-shadow: 0 0 15px gray;
+  transform: scale(0.95);
+}
+
+/*-----------------------------Paragraph-------------------------------*/
+
+p {
+  width: 97%;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: bisque;
+  border-radius: 15px;
+}
+
+/*-----------------------------Section7-------------------------------*/
+
+/*-----------------------------Footer-------------------------------*/
