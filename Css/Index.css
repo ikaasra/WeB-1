@@ -25,6 +25,11 @@ div.backup {
   text-align: center;
   font-size: xx-large;
   transition-duration: 0.5s;
+
+  animation: bounce; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 1s; /* don't forget to set a duration! */
+  animation-delay: 3s;
+  /* animation-iteration-count: infinite; */
 }
 
 div.backup > a {
@@ -33,6 +38,7 @@ div.backup > a {
   display: block;
   border-radius: 50px;
   padding: 9px;
+  display: inline-block;
 }
 
 div.backup > a > span {
@@ -40,8 +46,27 @@ div.backup > a > span {
 }
 
 div.backup:hover {
-  transform: scale(1.2);
+  transform: scale(1.1);
   box-shadow: 0 0 8px purple;
+}
+
+div.backup > a > span.title {
+  visibility: hidden;
+  position: absolute;
+  bottom: 20%;
+  left: 200%;
+  transform: translateX(-50%);
+
+  background-color: #222;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+div.backup:hover > a > span.title {
+  visibility: visible;
 }
 
 /*----------------------------ScrollBar----------------------------*/
@@ -1021,9 +1046,79 @@ p {
 
 /*-----------------------------Section7-------------------------------*/
 
+main > div.titlle {
+  width: 97%;
+  margin-inline: auto;
+  margin-bottom: -40px;
+  margin-top: 10px;
+  /* background-color: #00a645; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+div.titlle > div:first-child {
+  width: 100%;
+  /* background-color: skyblue; */
+  display: flex;
+  justify-content: space-between;
+}
+
+div.titlle > div > .logo {
+  /* background-color: orange; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+div.titlle > div > .logo > img {
+  width: 40px;
+  height: 40px;
+}
+
+div.titlle > div > .logo > h2 {
+  color: black;
+  transition-duration: 0.3s;
+}
+
+div.titlle > div > .logo > h2:hover {
+  color: #00a645;
+}
+
+div.titlle > div > .timer {
+  /* background-color: orange; */
+  width: 500px;
+  height: 100px;
+  display: flex;
+  justify-content: left;
+  gap: 30px;
+  align-items: center;
+}
+
+div.titlle > div > .timer > .more {
+  /* background-color: green; */
+  width: 35%;
+  height: 50%;
+  text-align: center;
+  border-radius: 10px;
+  line-height: 50px;
+}
+
+div.titlle > div > .timer > .more > a {
+  /* background-color: aquamarine; */
+  width: 100%;
+  height: 100%;
+  display: inline-block;
+  border-radius: 10px;
+  text-decoration-line: none;
+  color: #00a645;
+  font-size: 20px;
+}
+
 section.se7 {
   width: 97%;
-  margin: 20px auto;
+  margin: auto;
   height: 300px;
   /* background-color: burlywood; */
   position: relative;
@@ -1034,7 +1129,7 @@ section.se7 > div.mag {
   height: 200px;
   /* background-color: skyblue; */
   position: absolute;
-  top: 25px;
+  top: 5px;
   left: 50px;
 }
 
@@ -1043,6 +1138,8 @@ section.se7 > div.detail {
   height: 100%;
   /* background-color: skyblue; */
 }
+
+/*/----------------------Swiper4--------------------------*/
 
 .swiper4 {
   /* width: 500px;
@@ -1104,4 +1201,38 @@ section.se7
   object-fit: cover;
 }
 
+/*/----------------------Up-button--------------------------*/
+
+div.Up {
+  width: 97%;
+  /* background-color: #00a645; */
+  margin: 20px auto;
+  text-align: center;
+}
+
+div.Up > button {
+  width: 200px;
+  height: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 0 rgb(188, 189, 188);
+  transition-duration: 0.1s;
+  border: unset;
+  cursor: pointer;
+}
+
+div.Up > button:active {
+  box-shadow: none;
+  transform: translateY(10px);
+}
+
 /*-----------------------------Footer-------------------------------*/
+
+footer {
+  width: 90%;
+  height: 300px;
+  transform: translateY(170px);
+  /* background-color: bisque; */
+  margin: 50px auto;
+  border-top: 1px solid rgba(128, 128, 128, 0.473);
+  text-align: center;
+}
